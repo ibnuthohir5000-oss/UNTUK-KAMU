@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kenangan Angkatan 2026 kelas 9 MTS DARUSSALAM</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#080b17;
+color:white;
+overflow-x:hidden;
+}
+
+body::before{
+content:"";
+position:fixed;
+inset:0;
+background:
+radial-gradient(circle at 20% 20%, rgba(0,255,255,.15), transparent 30%),
+radial-gradient(circle at 80% 30%, rgba(255,0,255,.15), transparent 30%),
+radial-gradient(circle at 50% 80%, rgba(0,150,255,.15), transparent 35%);
+z-index:-1;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+backdrop-filter:blur(20px);
+background:rgba(0,0,0,.3);
+display:flex;
+justify-content:center;
+gap:25px;
+padding:18px;
+z-index:999;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+font-weight:600;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00ffff;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:40px;
+}
+
+.hero-content h1{
+font-size:5rem;
+font-weight:800;
+background:linear-gradient(90deg,#00ffff,#ff00ff,#00ffff);
+background-size:300%;
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+animation:shine 8s linear infinite;
+}
+
+@keyframes shine{
+0%{background-position:0%;}
+100%{background-position:300%;}
+}
+
+.hero p{
+margin-top:20px;
+font-size:1.2rem;
+opacity:.8;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:15px 35px;
+border-radius:50px;
+background:linear-gradient(45deg,#00ffff,#ff00ff);
+color:white;
+text-decoration:none;
+font-weight:700;
+}
+
+section{
+padding:100px 10%;
+}
+
+.section-title{
+font-size:3rem;
+margin-bottom:40px;
+text-align:center;
+}
+
+.glass{
+background:rgba(255,255,255,.08);
+border:1px solid rgba(255,255,255,.1);
+backdrop-filter:blur(15px);
+border-radius:25px;
+padding:30px;
+}
+
+.timeline{
+position:relative;
+margin-top:40px;
+}
+
+.timeline::before{
+content:"";
+position:absolute;
+left:50%;
+top:0;
+width:4px;
+height:100%;
+background:#00ffff;
+}
+
+.event{
+width:45%;
+padding:20px;
+background:rgba(255,255,255,.08);
+border-radius:20px;
+margin-bottom:40px;
+}
+
+.left{
+margin-right:auto;
+}
+
+.right{
+margin-left:auto;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:20px;
+transition:.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+padding:25px;
+border-radius:20px;
+background:rgba(255,255,255,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.quote{
+font-size:1.2rem;
+font-style:italic;
+text-align:center;
+line-height:2;
+}
+
+.counter{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+text-align:center;
+}
+
+.number{
+font-size:3rem;
+font-weight:800;
+}
+
+footer{
+padding:60px;
+text-align:center;
+background:#050814;
+margin-top:80px;
+}
+
+.music{
+position:fixed;
+bottom:20px;
+right:20px;
+padding:15px;
+border-radius:50%;
+background:#00ffff;
+color:black;
+cursor:pointer;
+font-weight:bold;
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+font-size:3rem;
+}
+
+.timeline::before{
+left:10px;
+}
+
+.event{
+width:100%;
+margin-left:20px;
+}
+
+.counter{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#story">Perjalanan</a>
+<a href="#gallery">Galeri</a>
+<a href="#friends">Teman</a>
+<a href="#message">Pesan</a>
+</nav>
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<h1>KENANGAN ANGKATAN 2026 KELAS 9 MTS DARUSSALAM </h1>
+
+<p>
+Sebuah cerita yang dimulai dari ruang kelas,
+tawa di koridor sekolah,
+dan mimpi yang tumbuh bersama.
+</p>
+
+<a href="#story" class="btn">
+Jelajahi Kenangan
+</a>
+
+</div>
+
+</section>
+
+<section id="story">
+
+<h2 class="section-title">
+Perjalanan Kami
+</h2>
+
+<div class="timeline">
+
+<div class="event left">
+<h3>Awal Pertemuan</h3>
+<p>
+Hari pertama sekolah menjadi awal cerita yang tidak akan pernah terlupakan.
+Semua masih asing, namun perlahan menjadi keluarga.
+</p>
+</div>
+
+<div class="event right">
+<h3>Belajar Bersama</h3>
+<p>
+Tugas, ujian, kerja kelompok, dan perjuangan mengejar nilai
+membentuk kenangan yang berharga.
+</p>
+</div>
+
+<div class="event left">
+<h3>Organisasi dan Kegiatan</h3>
+<p>
+OSIS, lomba, olahraga, pentas seni,
+semua menjadi bagian dari perjalanan kami.
+</p>
+</div>
+
+<div class="event right">
+<h3>Perpisahan</h3>
+<p>
+Kini kami berdiri di ujung perjalanan sekolah,
+siap menatap masa depan.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">
+Statistik Angkatan
+</h2>
+
+<div class="counter">
+
+<div class="glass">
+<div class="number">15</div>
+<p>Siswa</p>
+</div>
+
+<div class="glass">
+<div class="number">3</div>
+<p>Tahun Bersama</p>
+</div>
+
+<div class="glass">
+<div class="number">1000+</div>
+<p>Hari Kenangan</p>
+</div>
+
+<div class="glass">
+<div class="number">∞</div>
+<p>Persahabatan</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="gallery">
+
+<h2 class="section-title">
+Galeri Kenangan
+</h2>
+
+<div class="gallery">
+
+<img src="https://picsum.photos/500/500?1">
+<img src="https://picsum.photos/500/500?2">
+<img src="https://picsum.photos/500/500?3">
+<img src="https://picsum.photos/500/500?4">
+<img src="https://picsum.photos/500/500?5">
+<img src="https://picsum.photos/500/500?6">
+<img src="https://picsum.photos/500/500?7">
+<img src="https://picsum.photos/500/500?8">
+
+</div>
+
+</section>
+
+<section id="friends">
+
+<h2 class="section-title">
+Pesan Sahabat
+</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Ahmad</h3>
+<p>
+Jangan lupa dengan semua perjuangan kita.
+Semoga sukses di jalan masing-masing.
+</p>
+</div>
+
+<div class="card">
+<h3>Siti</h3>
+<p>
+Terima kasih sudah menjadi keluarga terbaik selama sekolah.
+</p>
+</div>
+
+<div class="card">
+<h3>Budi</h3>
+<p>
+Walau nanti terpisah kota, persahabatan tetap ada.
+</p>
+</div>
+
+<div class="card">
+<h3>Rina</h3>
+<p>
+Semoga suatu hari kita bisa berkumpul kembali dan mengenang masa ini.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="message">
+
+<h2 class="section-title">
+Untuk Masa Depan
+</h2>
+
+<div class="glass">
+
+<p class="quote">
+"Bukan tentang seberapa lama kita bersama,
+tetapi tentang kenangan yang tetap hidup
+meskipun waktu terus berjalan."
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>Sampai Jumpa, Bukan Selamat Tinggal</h2>
+
+<br>
+
+<p>
+Angkatan 2026 KELAS 9
+</p>
+
+<br>
+
+<p>
+Dibuat dengan ❤️ untuk seluruh teman dan guru.
+</p>
+
+</footer>
+
+<div class="music" onclick="showMessage()">
+♫
+</div>
+
+<script>
+
+function showMessage(){
+alert(
+"Terima kasih telah menjadi bagian dari perjalanan ini. ❤️"
+);
+}
+
+const observer = new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.animate([
+{
+opacity:0,
+transform:'translateY(50px)'
+},
+{
+opacity:1,
+transform:'translateY(0)'
+}
+],{
+duration:1000,
+fill:'forwards'
+});
+}
+});
+});
+
+document.querySelectorAll('section,.card,.event').forEach(el=>{
+observer.observe(el);
+});
+
+</script>
+
+</body>
+</html>
